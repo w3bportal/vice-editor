@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Copyright (c) 2026 Vice Republic. MIT License: see LICENSE. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Vice Editor</title>
+<script src="lang.js"></script>
+<link rel="stylesheet" href="editor.css">
+<body>
+<canvas id="air" hidden></canvas>
+<div id="fx" hidden><i id="tint"></i><i id="vignette"></i><i id="grain"></i><i id="lines"></i><i id="flash"></i><i id="barA"></i><i id="barB"></i><i id="black"></i></div>
+<div id="words" data-raw hidden></div>
+<div id="focus" hidden></div>
+<div id="dot" hidden></div>
+<div id="guide" hidden><i></i><i></i></div>
+<div id="grid" hidden><i></i><i></i><i></i><i></i></div>
+<div id="rec" hidden><i></i><b>REC</b><span>00:00</span></div>
+
+<main id="full" hidden>
+  <svg id="back" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <header>
+    <p class="brand"><em>Vice</em> Editor</p>
+    <h1></h1>
+    <p class="sub"></p>
+    <hr>
+  </header>
+  <nav id="menu" hidden></nav>
+  <section id="about" hidden><h2></h2><hr><p></p></section>
+  <section id="name" hidden><div><span data-raw></span><u></u><hr></div><p></p><div id="board" hidden></div></section>
+  <div id="list" hidden></div><i id="bar" hidden><i></i></i>
+  <div id="picture" hidden><img alt="" hidden></div>
+  <section id="card" hidden><h2 data-raw></h2><hr><p></p></section>
+  <section id="load" hidden><b></b><span></span><i><i></i></i></section>
+</main>
+
+<main id="edit" hidden>
+  <svg id="gizmo" hidden aria-hidden="true"></svg>
+  <section id="panel">
+    <div id="tabs"></div>
+    <h2></h2><hr>
+    <div id="rows"></div><i id="rowbar"><i></i></i>
+    <hr id="cut"><p id="help"></p>
+  </section>
+  <section id="line">
+    <b data-raw></b><span></span>
+    <div id="track"><i id="kept"></i><i id="from" class="end"></i><i id="to" class="end"></i><div id="cuts"></div><div id="keys"></div><i id="head"></i></div>
+    <div id="lanes" hidden></div>
+  </section>
+</main>
+<p id="notice" hidden></p>
+<footer id="keysbar" hidden></footer>
+<script src="air.js"></script>
+<script src="editor.js"></script>

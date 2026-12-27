@@ -1,0 +1,23 @@
+description = "Vice Republic | Vice Editor: record what happens (/record), then film it again with cameras of your own and save it as a video (launcher 1.0.74)"
+version = "1.0.0"
+autostart = true
+server_scripts = ["server.luau"]
+client_scripts = ["lang.luau", "config.luau", "look.luau", "layers.luau", "studio.luau", "air.luau", "glow.luau", "things.luau", "looks.luau", "pieces.luau", "wear.luau", "scene.luau", "acts.luau", "rows.luau", "client.luau"]
+ui_page = "ui/index.html"
+files = [
+    "ui/lang.js",
+    "ui/words/es.json",
+    "ui/words/fr.json",
+    "ui/words/pt.json",
+    "ui/index.html",
+    "ui/editor.css",
+    "ui/editor.js",
+    "ui/air.js",
+    "ui/Outfit.ttf",
+    "ui/OFL-Outfit.txt",
+    "ui/barlow-condensed-600.woff2",
+    "ui/barlow-condensed-700.woff2",
+    "ui/barlow-condensed-OFL.txt",
+    "ui/MrDafoe-Regular.ttf",
+    "ui/OFL-MrDafoe.txt",
+]
