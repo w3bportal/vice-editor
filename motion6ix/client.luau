@@ -3189,10 +3189,10 @@ close = function()
 	R, project, P.shot, P.name = nil, nil, nil, nil
 	leave_clip()
 	sign(false)
-	net.emit("vice-editor:close")
+	net.emit("motion6ix:close")
 	SendNUIMessage({ action = "close" })
 	SetNuiFocus(false, false)
-	pcall(call, "xel_core", "clearScreen", "vice-editor", false)
+	pcall(call, "xel_core", "clearScreen", "motion6ix", false)
 	if from_menu then
 		from_menu = false
 		set_timeout(50, function()
@@ -3217,13 +3217,13 @@ local function show(menu: boolean): boolean
 	rec_over()
 	from_menu, asked_at = menu, now()
 	SetNuiPersistent(true) -- the page loads meanwhile
-	net.emit("vice-editor:open")
+	net.emit("motion6ix:open")
 	return true
 end
-net.on("vice-editor:may", function(may, why)
+net.on("motion6ix:may", function(may, why)
 	if not asked_at then
 		if may then
-			net.emit("vice-editor:close")
+			net.emit("motion6ix:close")
 		end
 		return
 	end
@@ -3231,7 +3231,7 @@ net.on("vice-editor:may", function(may, why)
 	SetNuiFocusKeepInput(true)
 	if may == true and not SetNuiFocus(true, true) then
 		may, why = false, "Another page is open."
-		net.emit("vice-editor:close")
+		net.emit("motion6ix:close")
 	end
 	if may ~= true then
 		SetNuiPersistent(false)
@@ -3513,7 +3513,7 @@ on("tick", function()
 	end
 	if t > lease then
 		lease = t + 1
-		pcall(call, "xel_core", "clearScreen", "vice-editor", true)
+		pcall(call, "xel_core", "clearScreen", "motion6ix", true)
 	end
 	if not (E and E.edit) then
 		if IsNuiFocused() then

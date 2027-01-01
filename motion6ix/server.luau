@@ -41,17 +41,17 @@ local function why_not(id: number): string?
 	return nil
 end
 
-net.limit("vice-editor:open", 5, 5000)
-net.on("vice-editor:open", function(id)
+net.limit("motion6ix:open", 5, 5000)
+net.on("motion6ix:open", function(id)
 	local why = why_not(id)
 	-- Only the newer servers have this one: others don't see them stand there then.
 	if not why and type(set_spectator) == "function" and set_spectator(id, true) ~= true then
 		why = "Not while somebody watches you play."
 	end
 	editing[id] = why == nil or nil
-	net.emit(id, "vice-editor:may", why == nil, why)
+	net.emit(id, "motion6ix:may", why == nil, why)
 end)
-net.limit("vice-editor:close", 5, 5000)
+net.limit("motion6ix:close", 5, 5000)
 local function out(id: number)
 	if editing[id] then
 		editing[id] = nil
@@ -60,7 +60,7 @@ local function out(id: number)
 		end
 	end
 end
-net.on("vice-editor:close", out)
+net.on("motion6ix:close", out)
 on("player_left", function(p)
 	editing[p.id], fought[p.id] = nil, nil
 end)

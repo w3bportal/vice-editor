@@ -1,6 +1,6 @@
 # Motion6ix
 
-A replay editor, face mocap and film studio for FasterMP servers, by Vice Republic. It was called Vice Editor before; only the folder still has that name. Record what happens around you while you play, then film it again with your own cameras and save it as a video.
+A replay editor, face mocap and film studio for FasterMP servers, by Vice Republic. Record what happens around you while you play, then film it again with your own cameras and save it as a video.
 
 ## Before you install
 
@@ -21,7 +21,7 @@ It works with keyboard and mouse or a controller, in English, Spanish, French an
 
 ## Install
 
-1. Copy the `vice-editor` folder into your server's `resources` folder. Keep the folder name: the client only gives these functions to a resource called `vice-editor`.
+1. Copy the inner `motion6ix` folder into your server's `resources` folder. If your client gives the functions below only to a resource with a certain name, allow `motion6ix` there.
 2. Restart the server. The resource starts by itself (`autostart = true` in `resource.toml`).
 
 | Command | What it does |
@@ -30,7 +30,7 @@ It works with keyboard and mouse or a controller, in English, Spanish, French an
 | `/editor` | Opens the editor. |
 | `/photo` | Freezes the moment and opens it in the editor. |
 
-The command names, limits, title phrases and quality levels are in `vice-editor/config.luau`.
+The command names, limits, title phrases and quality levels are in `motion6ix/config.luau`.
 
 The [XEL framework](https://github.com/xel-framework/xel) is optional. With it, the editor also checks that the player has a character and is not cuffed or down. The links to Vice Republic's own scripts (`vice-lang`, `vice-pause`, `vice-tasks`, `txadmin-menu`) are optional too.
 
@@ -50,7 +50,7 @@ The editor checks for `clips.record` and `camera.place` when it starts. The othe
 | `clips.faces`, `face_can` | Recorded faces |
 | `camera.place`, `camera.mouse` | The editor's camera |
 
-`vice-editor/client.luau` shows how each one is called and what it returns.
+`motion6ix/client.luau` shows how each one is called and what it returns.
 
 ## License
 
@@ -62,6 +62,6 @@ These parts belong to others and keep their own licenses:
 |---|---|---|
 | `looks.luau`, `pieces.luau` | [XEL framework](https://github.com/xel-framework/xel). In `looks.luau` only a comment about the license was added. Vice Republic changed `pieces.luau` in December 2026: tops, pants and shoes can be taken off (`BARE`, `Pieces.strip`). | LGPL-3.0-or-later: `licenses/LGPL-3.0.txt`, `licenses/GPL-3.0.txt`, `licenses/XEL-NOTICE.txt` |
 | Names and hashes in `things.luau` | [Kerosene](https://github.com/ACDevkit/Kerosene) | MIT: `licenses/Kerosene-MIT.txt` |
-| Outfit, Barlow Condensed and Mr Dafoe fonts | See the `OFL` files in `vice-editor/ui` | SIL Open Font License |
+| Outfit, Barlow Condensed and Mr Dafoe fonts | See the `OFL` files in `motion6ix/ui` | SIL Open Font License |
 
 This is a fan project. It is not made or approved by the game's makers.
