@@ -17,8 +17,8 @@ main, #fx, #guide, #grid { position: fixed; inset: 0 }
 #back { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #33343f; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 14 10 }
 header { position: absolute; left: calc(96 * var(--u)); right: calc(96 * var(--u)); top: 0 }
 header > * { position: absolute; left: 0; white-space: nowrap }
-.brand { top: calc(71 * var(--u)); font: 700 calc(31 * var(--u))/calc(42 * var(--u)) Outfit, sans-serif; padding-left: calc(85 * var(--u)) }
-.brand em { position: absolute; left: calc(4 * var(--u)); top: calc(-4 * var(--u)); color: var(--pink); font: 400 calc(41 * var(--u))/calc(44 * var(--u)) "Mr Dafoe", cursive }
+.brand { top: calc(71 * var(--u)); font: 700 calc(31 * var(--u))/calc(42 * var(--u)) Outfit, sans-serif; padding-left: calc(117 * var(--u)) }
+.brand em { position: absolute; left: calc(9 * var(--u)); top: calc(-4 * var(--u)); color: var(--pink); font: 400 calc(41 * var(--u))/calc(44 * var(--u)) "Mr Dafoe", cursive }
 h1 { top: calc(101 * var(--u)); font: 700 calc(66 * var(--u))/calc(76 * var(--u)) var(--cond); letter-spacing: .012em; color: #fff }
 .sub { top: calc(176 * var(--u)); color: #b5b5bc; font: 350 calc(25 * var(--u))/calc(32 * var(--u)) Outfit, sans-serif; letter-spacing: .015em }
 header hr { top: calc(220 * var(--u)); width: 100% }

@@ -1,5 +1,5 @@
 -- Copyright (c) 2026 Vice Republic. MIT License: see LICENSE.
--- The Vice Editor. Records what happens around the player (/record), and films it again with cameras of their own. The launcher (1.0.69)
+-- Motion6ix. Records what happens around the player (/record), and films it again with cameras of their own. The launcher (1.0.69)
 -- does the recording, puts a clip back on the street and writes the video (`clips`, `camera.place`); what is asked of it, and every
 -- menu, is here. The page only draws what `draw` sends it and says what was clicked. Sums of the camera: look.luau. The timeline's: layers.luau.
 -- Rows: rows.luau. The picture, the lights and the cars: studio.luau.
@@ -1019,7 +1019,7 @@ local MENU = {
 		end
 		go("manage")
 	end },
-	{ "Exit ViceEditor", function() close() end },
+	{ "Exit Motion6ix", function() close() end },
 }
 local function menu_text(i: number): string
 	local how = `Record with /{Config.command} or hold L3+R3.`
@@ -2450,7 +2450,7 @@ local NO_KEYS = {
 local function prompts()
 	local BACK = { "Back", { "Esc" }, { "B" }, "back" }
 	if page == "menu" then
-		return { { "Exit ViceEditor", { "Esc" }, { "B" }, "back" }, { "Select", { "Enter" }, { "A" }, "enter" } }
+		return { { "Exit Motion6ix", { "Esc" }, { "B" }, "back" }, { "Select", { "Enter" }, { "A" }, "enter" } }
 	elseif page == "name" and pad then
 		return { BACK, { "Capitals", {}, { "LB" } }, { "Space", {}, { "Y" } }, { "Delete", {}, { "X" } }, { "Type", {}, { "A" } }, { "Done", {}, { "RB" } } }
 	elseif page == "name" then
@@ -3468,11 +3468,11 @@ register_command("editor", function()
 	if not show(false) then
 		ui.notify("You are not in the city yet.", 4000)
 	end
-end, { help = "The Vice Editor: films your recorded clips again with cameras of your own", usage = "/editor" })
-register_command(Config.command, rec_switch, { help = "Starts recording a clip for the Vice Editor, and ends it", usage = "/" .. Config.command })
+end, { help = "Motion6ix: films your recorded clips again with cameras of your own", usage = "/editor" })
+register_command(Config.command, rec_switch, { help = "Starts recording a clip for Motion6ix, and ends it", usage = "/" .. Config.command })
 
 if P.can then
-	register_command(Config.photo, P.begin, { help = "Freezes this moment in the Vice Editor, to take a photo of it", usage = "/" .. Config.photo })
+	register_command(Config.photo, P.begin, { help = "Freezes this moment in Motion6ix, to take a photo of it", usage = "/" .. Config.photo })
 end
 
 local last, held_since, lease = now(), nil, 0

@@ -1,6 +1,6 @@
 # Motion6ix
 
-A replay editor, face mocap and film studio for FasterMP servers, by Vice Republic. It was called Vice Editor before, so the folder and the in-game help still use that name. Record what happens around you while you play, then film it again with your own cameras and save it as a video.
+A replay editor, face mocap and film studio for FasterMP servers, by Vice Republic. It was called Vice Editor before; only the folder still has that name. Record what happens around you while you play, then film it again with your own cameras and save it as a video.
 
 ## Before you install
 
